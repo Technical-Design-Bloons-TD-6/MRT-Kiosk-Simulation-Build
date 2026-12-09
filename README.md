@@ -2,11 +2,9 @@
 
 A playable metro station in Unreal Engine, built by a team of eight to test a ticket kiosk design.
 
-**Screenshots and gameplay video:** https://chloe-gportfolio.netlify.app/projects/mrt-kiosk-simulation
-
 ## About
 
-For Technical Design Methods, our team designed a ticket kiosk for a public transit system, then built a playable metro station in Unreal Engine 5 to test it. Players can buy one-way, return and day pass tickets, top up a transit card, or call a staff member for help.
+For our Technical Design module, we designed a ticket kiosk for a public transit system, then built a playable metro station in Unreal Engine 5 to test it. Players can buy one-way, return and day pass tickets, top up a transit card, or call a staff member for help.
 
 This repository only contains the packaged Windows build. The source project is private.
 
@@ -16,6 +14,14 @@ This repository only contains the packaged Windows build. The source project is 
 2. Unzip it and run the **.exe**.
 
 Windows only. If Windows shows "Windows protected your PC", click **More info → Run anyway**.
+
+## Controls
+
+| Action | Control |
+|---|---|
+| Move | W, A, S, D |
+| Look around | Mouse |
+| Interact (kiosk buttons, staff help, etc.) | Aim the crosshair and left-click |
 
 ## Team
 
